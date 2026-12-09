@@ -1,4 +1,4 @@
-package org.tnsif.cpg.c2tc.javabasics;
+package org.tnsif.cg.c2tc.javabasics;
 
 public class TypeCasting {
 	public static void main(String[] args) {
