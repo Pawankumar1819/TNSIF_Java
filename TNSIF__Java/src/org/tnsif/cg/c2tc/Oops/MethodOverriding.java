@@ -35,11 +35,13 @@ public class MethodOverriding {
 		h1.loanInterestRate();
 		Bank s1 = new Baroda();
 		s1.loanInterestRate();
+		HDFC h2=new HDFC();
 		
 		System.out.println("---------------------");
 		System.out.println(b1 instanceof Bank);
 		System.out.println(h1 instanceof HDFC);
 		System.out.println(s1 instanceof Baroda);
+		System.out.println(h2 instanceof Bank);
 
 	}
 
